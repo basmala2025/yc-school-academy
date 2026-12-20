@@ -21,7 +21,7 @@
 
 ---
 
-## 🌟 About This Repository | عن المستودع
+## 🌟 About This Repository 
 
 This repository hosts the **interactive learning materials** for **YC School (Young Coders Academy)**. Every session is designed as a **standalone, zero-dependency HTML5 interactive experience** (runs offline in any browser!) featuring:
 
@@ -43,12 +43,3 @@ This repository hosts the **interactive learning materials** for **YC School (Yo
 
 ---
 
-## 📂 Repository Structure | هيكلة الملفات
-
-```text
-yc-school/
-├── 📁 Scratch/                 # Level 1 interactive Scratch sessions & games
-├── 📁 Python/                  # Python interactive HTML lessons (Levels 1–4)
-│   ├── Level 3 (Sessions 6-8)  # Dual-Track Projects: ATM vs. Mini Quiz Game
-│   └── Level 4 (Sessions 1-8)  # OOP, Library System & Catch the Apple (Turtle)
-└── 📄 README.md                # You are here!
